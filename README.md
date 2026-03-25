@@ -11,11 +11,12 @@
 
 Hello everyone!
 
-I'm Pranav, the Top Gun of Tech at DYPCOE in his last second sortie of his flying career, soaring through the realms of AI and Data Science. As an ace coder in the digital skies, Pranav pilots React.js and Next.js to craft sleek, high-flying frontends, while commanding Node.js and MongoDB in the backend, executing precision data maneuvers.
+I'm Pranav, a Software Engineer and AI & Data Science graduate, building scalable and high-performance web applications. With 1.5+ years of experience in the MERN stack, I’ve delivered 10+ production projects and engineered enterprise admin panels serving thousands of users.
 
-In the UI dogfights, my creative jets paint the screen with innovative designs, transforming concepts into visually stunning interfaces. I'm not just a coder; I'm a tech maverick, blending creativity with coding expertise.
+I specialize in crafting sleek frontends with React.js & Next.js, while designing robust backend systems using Node.js, Express, and MongoDB. From optimizing performance to architecting scalable APIs, I focus on delivering impactful digital solutions.
 
-<a href="https://www.linkedin.com/in/kale-pranav/" target="_blank">Join me</a> on this high-altitude mission as he continues to break through the technological stratosphere, leaving a trail of innovation in my wake.
+Blending creativity with engineering, I turn ideas into efficient, user-centric products.
+<a href="https://www.linkedin.com/in/kale-pranav/" target="_blank">Join me</a> as I continue building and scaling innovative tech solutions 🚀
 
 ---
 
