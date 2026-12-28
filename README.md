@@ -1,92 +1,65 @@
 <p align="center">
-  <img src="./header.svg" alt="Pranav Kale. Full-stack developer, AI and data science engineer, UI/UX designer, Postman API Student Expert." width="100%">
+  <picture>
+    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/PranavKale03/PranavKale03/main/assets/header-mobile.svg">
+    <img src="./header.svg" alt="Pranav Kale. Product engineer, AI and data science engineer, UI/UX designer, Postman API Student Expert." width="100%">
+  </picture>
 </p>
 
-<p align="center">
-  <a href="https://github.com/PranavKale03?tab=followers"><img src="https://img.shields.io/github/followers/PranavKale03?style=flat-square&label=Followers&labelColor=555555&color=b5320f" alt="GitHub followers"></a>
-  &ensp;
-  <img src="https://komarev.com/ghpvc/?username=PranavKale03&label=Profile%20views&color=b5320f&style=flat-square" alt="Profile views">
+**I design, build and ship products: web apps, mobile apps and developer tools, from first sketch to live release.**
+
+I'm a product engineer and AI & Data Science graduate with 2+ years of experience. I've delivered 10+ production projects, including enterprise admin panels that serve thousands of users. I specialize in React and Next.js on the front end, with Node.js, Express and MongoDB behind it.
+
+<p>
+  <a href="https://www.pranavkale.in/"><img src="./assets/button-website.svg" alt="pranavkale.in" height="44"></a>&nbsp;
+  <a href="https://www.linkedin.com/in/kale-pranav/"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/PranavKale03/PranavKale03/main/assets/button-linkedin-mobile.svg"><img src="./assets/button-linkedin.svg" alt="LinkedIn" height="44"></picture></a>&nbsp;
+  <a href="mailto:pranavmkale99@gmail.com"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/PranavKale03/PranavKale03/main/assets/button-email-mobile.svg"><img src="./assets/button-email.svg" alt="Email" height="44"></picture></a>
 </p>
 
----
-
-Hello everyone!
-
-I'm Pranav, a Software Engineer and AI & Data Science graduate, building scalable and high-performance web applications. With 1.5+ years of experience in the MERN stack, I’ve delivered 10+ production projects and engineered enterprise admin panels serving thousands of users.
-
-I specialize in crafting sleek frontends with React.js & Next.js, while designing robust backend systems using Node.js, Express, and MongoDB. From optimizing performance to architecting scalable APIs, I focus on delivering impactful digital solutions.
-
-Blending creativity with engineering, I turn ideas into efficient, user-centric products.
-<a href="https://www.linkedin.com/in/kale-pranav/" target="_blank">Join me</a> as I continue building and scaling innovative tech solutions 🚀
-
----
+## Selected work
 
 <p align="center">
-  <img src="https://gitspulse.vercel.app/api/cards/stats?username=PranavKale03&theme=route&v=2" alt="GitHub stats" width="45%">
+  <a href="https://orbit-bz.vercel.app"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/PranavKale03/PranavKale03/main/assets/project-orbit-mobile.svg"><img align="top" src="./assets/project-orbit.svg" alt="Orbit. Free dashboards and invoice templates for Next.js and shadcn/ui." width="100%"></picture></a>
+  <a href="https://connecttx.vercel.app"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/PranavKale03/PranavKale03/main/assets/project-connectx-mobile.svg"><img align="top" src="./assets/project-connectx.svg" alt="ConnectX. Video meetings and real-time chat, as an app or an SDK." width="100%"></picture></a>
+  <a href="https://transomm.vercel.app"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/PranavKale03/PranavKale03/main/assets/project-transom-mobile.svg"><img align="top" src="./assets/project-transom.svg" alt="Transom. Opens your Postgres database in a calm browser tab." width="100%"></picture></a>
+  <a href="https://duelyy.vercel.app"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/PranavKale03/PranavKale03/main/assets/project-duely-mobile.svg"><img align="top" src="./assets/project-duely.svg" alt="Duely. Turns the monthly LIC due list PDF into a clear list for agents." width="100%"></picture></a>
+  <a href="https://trelllis.vercel.app"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/PranavKale03/PranavKale03/main/assets/project-trellis-mobile.svg"><img align="top" src="./assets/project-trellis.svg" alt="Trellis. A CRM for accounts, deals and the week ahead." width="100%"></picture></a>
+  <a href="https://benchhh.vercel.app"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/PranavKale03/PranavKale03/main/assets/project-bench-mobile.svg"><img align="top" src="./assets/project-bench.svg" alt="Bench. A lab for new tools, animations and integrations." width="100%"></picture></a>
+  <a href="https://www.amrutvahini.in"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/PranavKale03/PranavKale03/main/assets/project-amrutvahini-mobile.svg"><img align="top" src="./assets/project-amrutvahini.svg" alt="Amrutvahini. An archive of Marathi devotional literature, with a phone app." width="100%"></picture></a>
+  <a href="https://farmpass.vercel.app"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/PranavKale03/PranavKale03/main/assets/project-farmpass-mobile.svg"><img align="top" src="./assets/project-farmpass.svg" alt="FarmPass. Farmer ID cards with a QR code, ready for PVC printing." width="100%"></picture></a>
+</p>
+
+## What I work with
+
+<p align="center">
+  <picture>
+    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/PranavKale03/PranavKale03/main/assets/skills-mobile.svg">
+    <img src="./assets/skills.svg" alt="Skills. Core stack: React, Next.js, Node.js, Express, MongoDB. Languages: JavaScript, TypeScript, Python, C++, C. Frontend: Redux, Tailwind, Material UI, Sass, HTML, CSS. Backend and data: NestJS, Nginx, MySQL, Firebase, Supabase. Cloud and delivery: AWS, Vercel, Netlify, GitHub Actions, Sentry. Mobile and devices: Flutter, Android Studio, Arduino, Raspberry Pi. Design and web: Figma, Postman, WordPress, CodePen, Replit. Everyday tools: Git, GitHub, GitLab, VS Code, npm, pnpm, Babel." width="100%">
+  </picture>
+</p>
+
+## On GitHub
+
+<p align="center">
+  <img src="https://gitspulse.vercel.app/api/cards/stats?username=PranavKale03&theme=route&bg=0d1117&border=30363d&title=f0f6fc&text=9aa4af&accent=ff5a30&icon=f0f6fc" alt="GitHub stats" width="390">
   &emsp;
-  <img src="https://gitspulse.vercel.app/api/cards/streak?username=PranavKale03&theme=route&v=2" alt="GitHub streak" width="45%">
+  <img src="https://gitspulse.vercel.app/api/cards/streak?username=PranavKale03&theme=route&bg=0d1117&border=30363d&title=f0f6fc&text=9aa4af&accent=ff5a30&icon=f0f6fc" alt="GitHub streak" width="390">
 </p>
 
 <p align="center">
-  <img src="https://gitspulse.vercel.app/api/trophies?username=PranavKale03&theme=route&v=2" alt="GitHub trophies" width="50%">
+  <img src="https://gitspulse.vercel.app/api/trophies?username=PranavKale03&theme=route&bg=0d1117&border=30363d&title=f0f6fc&text=9aa4af&accent=ff5a30&icon=f0f6fc" alt="GitHub trophies" width="390">
 </p>
 
----
-
-<h1>My Skills 🛠</h1>
+## Open source badges
 
 <p align="center">
-<!--   <img alt="Python" src="https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54"/>
-  <img alt="C++" src="https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white" />
-  <img alt="HTML5" src="https://img.shields.io/badge/html5-%23E34F26.svg?&style=for-the-badge&logo=html5&logoColor=white" />
-  <img alt="CSS3" src="https://img.shields.io/badge/css3-%231572B6.svg?&style=for-the-badge&logo=css3&logoColor=white" />
-  <img alt="JavaScript" src="https://img.shields.io/badge/javascript-%23323330.svg?&style=for-the-badge&logo=javascript&logoColor=%23F7DF1E" />
-  <img alt="ReactJs" src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
-  <img alt="Git" src="https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white" />
-  <img alt="VS Code" src="https://img.shields.io/badge/Visual_Studio_Code-0078D4?style=for-the-badge&logo=visual%20studio%20code&logoColor=white" />
-  <img alt="Figma" src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white"/> 
-  <img alt="Canva" src="https://img.shields.io/badge/Canva-%2300C4CC.svg?&style=for-the-badge&logo=Canva&logoColor=white"/> -->
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=py,c,cpp,html,css,js,ts,sass,tailwind,npm,pnpm,babel,react,nextjs,nodejs,nestjs,express,redux,flutter,git,github,githubactions,gitlab,aws,nginx,mongodb,firebase,supabase,vscode,postman,androidstudio,codepen,materialui,figma,arduino,raspberrypi,mysql,replit,netlify,vercel,sentry,wordpress&theme=dark&perline=15" />
-  </a>
+  <a href="https://holopin.io/@pranavmkale99"><img src="https://holopin.me/pranavmkale99" alt="Pranav's Holopin badges, including Hacktoberfest contributor levels 1 to 4" width="100%"></a>
 </p>
 
----
+<p align="center">
+  <a href="https://github.com/PranavKale03?tab=followers"><img src="https://gitspulse.vercel.app/api/badge?username=PranavKale03&type=followers&theme=route&bg=0d1117&border=30363d&title=f0f6fc&text=9aa4af&accent=ff5a30" alt="GitHub followers" height="44"></a>&nbsp;
+  <img src="https://gitspulse.vercel.app/api/badge?username=PranavKale03&type=views&theme=route&bg=0d1117&border=30363d&title=f0f6fc&text=9aa4af&accent=ff5a30" alt="Profile views" height="44">
+</p>
 
-[![An image of @pranavmkale99's Holopin badges, which is a link to view their full Holopin profile](https://holopin.me/pranavmkale99)](https://holopin.io/@pranavmkale99)
-
----
-
-## Connect with me 🤝  
-
-<div align="center">
- <a target="_blank" href="https://www.linkedin.com/in/kale-pranav/">
-<img src=https://img.shields.io/badge/linkedin-%231E77B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white alt=linkedin style="margin-bottom: 5px;" />
-</a>
-
-<a target="_blank" href="https://github.com/PranavKale03">
-<img src=https://img.shields.io/badge/github-%2324292e.svg?&style=for-the-badge&logo=github&logoColor=white alt=github style="margin-bottom: 5px;" />
-</a>
-                                                                                                                                                  
-<a target="_blank" href="mailto:pranavmkale99@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
-                                                                                                   
-</div>
-   
-                                                                                                   
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif"></a>  
-
-                                                                                                                
-<div align="center">
-<img src="https://github.com/kothariji/kothariji/blob/master/github-user-contribution.svg"></img>
-</div>
-                                                                                          
-<img src="https://github.com/PranavKale03/PranavKale03/blob/main/anime.svg" alt="stacks" width = "100%"/>                                                                                          
- 
-                                                                                          
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif"></a>                                                                                            
-  
-                                                                                                                
-Don't forget to leave a ⭐ from [here](https://github.com/PranavKale03) if you like 😁 <br/>
-Thank you for visiting...
+<p align="center">
+  <a href="https://www.pranavkale.in/#contact"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/PranavKale03/PranavKale03/main/assets/closing-mobile.svg"><img src="./assets/closing.svg" alt="Let's build something together. Get in touch." width="100%"></picture></a>
+</p>
