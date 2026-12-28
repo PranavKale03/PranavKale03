@@ -1,10 +1,11 @@
-[![GitHub Follow](https://img.shields.io/github/followers/PranavKale03?style=social&logo=github)](https://github.com/PranavKale03)
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=PranavKale03&label=Profile%20views&color=0e75b6&style=flat" alt="PranavKale03" /> </p>
-
-# ![](<https://github.com/Akash-Salvi/Akash-Salvi/blob/master/Hello(1).gif>)[Pranav Kale](https://github.com/PranavKale03)<img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="30px">
+<p align="center">
+  <img src="./header.svg" alt="Pranav Kale. Full-stack developer, AI and data science engineer, UI/UX designer, Postman API Student Expert." width="100%">
+</p>
 
 <p align="center">
-  <a href="https://github.com/aryanjangid/readme-typing-svg"><img width="1200" src="https://readme-typing-svg.herokuapp.com?font=Time+New+Roman&color=cyan&size=25&center=true&vCenter=true&width=600&height=100&lines=Full-Stack+Developer;AI+and+Data+Science+Engineer;UI/UX+Designer;Postman+API+Student+Expert;"></a>
+  <a href="https://github.com/PranavKale03?tab=followers"><img src="https://img.shields.io/github/followers/PranavKale03?style=flat-square&label=Followers&labelColor=555555&color=b5320f" alt="GitHub followers"></a>
+  &ensp;
+  <img src="https://komarev.com/ghpvc/?username=PranavKale03&label=Profile%20views&color=b5320f&style=flat-square" alt="Profile views">
 </p>
 
 ---
