@@ -21,20 +21,16 @@ Blending creativity with engineering, I turn ideas into efficient, user-centric 
 ---
 
 <p align="center">
-  <!-- <img src="https://github-readme-stats.vercel.app/api?username=PranavKale03&border_radius=40%&show_icons=true&hide_border=true&theme=algolia"> -->
-  <img src="https://gitspulse.vercel.app/api/stats?user=PranavKale03">
+  <img src="https://gitspulse.vercel.app/api/cards/stats?username=PranavKale03&theme=route&v=2" alt="GitHub stats" width="45%">
+  &emsp;
+  <img src="https://gitspulse.vercel.app/api/cards/streak?username=PranavKale03&theme=route&v=2" alt="GitHub streak" width="45%">
+</p>
+
+<p align="center">
+  <img src="https://gitspulse.vercel.app/api/trophies?username=PranavKale03&theme=route&v=2" alt="GitHub trophies" width="50%">
 </p>
 
 ---
-
-<p align="center">
-   <!-- <img src="https://github-readme-streak-stats.herokuapp.com/?&user=PranavKale03"> -->
-   <img src="https://gitspulse.vercel.app/api/streak?user=PranavKale03">
-</p>
-
---- 
-
-
 
 <h1>My Skills 🛠</h1>
 
