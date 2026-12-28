@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
     <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/PranavKale03/PranavKale03/main/assets/header-mobile.svg">
-    <img src="./header.svg" alt="Pranav Kale. Product engineer, AI and data science engineer, UI/UX designer, Postman API Student Expert." width="100%">
+    <img src="./assets/header.svg" alt="Pranav Kale. Product engineer, AI and data science engineer, UI/UX designer, Postman API Student Expert." width="100%">
   </picture>
 </p>
 
